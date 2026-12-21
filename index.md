@@ -2,7 +2,7 @@
 layout: default
 ---
 
-Welcome to the **University of Wisconsin Eau Claire's** student run Computer Science website.
+Welcome to the **University of Wisconsin Eau Claire's** student run Computer Science website. This is an unofficial page without faculty or university endorsement. It's just made by students out of passion.
 
 ---
 
@@ -10,6 +10,7 @@ Welcome to the **University of Wisconsin Eau Claire's** student run Computer Sci
 
 - [Clubs](/clubs)
 - [Computer Science Department FAQ](/faq)
+- [Webring](/webring)
 - More to come...
 
 ---
