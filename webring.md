@@ -31,4 +31,4 @@ Reach out to Reed Over email as he will arrange the addition of your site to the
 
 ## Development
 
-It's not ideal the way it works but It's great that It works completely statically. The list of sites is stored in an array and based on the URL parameters it sends you to the right site. When making a new version, edit `wr.html` and then run it through [https://htmlminifier.org/](https://htmlminifier.org/) which squashes the javascript and HTML into a smaller file size. This reduces file size by ~35% which helps keep load times a millisecond or two faster. ;) Nothing crazy though. 
+It's not ideal the way it works but It's great that It works completely statically. The list of sites is stored in an array and based on the URL parameters it sends you to the right site. When making a new version, edit `wr.html` and then run it through [https://htmlminifier.org/](https://htmlminifier.org/) which squashes the javascript and HTML into a smaller disk size. Then, just replace the code in `wr-mini.html` with the newly minified code. This reduces file size by ~35% (with the current ring size as of writing) which helps keep load times a millisecond or two faster.
