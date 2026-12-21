@@ -19,10 +19,11 @@ We want to make a web ring for all UWEC students, that would like to participate
 
 | Index | Owner | Website | Date Added |
 | ----- |-------|---------|------------|
-| 0 | UWEC.dev | https://uwec.dev | 12/19/2026 |
-| 1 | Reed Graf | https://www.reedgraf.com | 12/19/2026 |
-| 2 | Jack Hagen | https://hagen.rip | 12/19/2026 |
-| 3 | Silas Eacret | https://silaseacret.com | 12/19/2026 |
+| 0 | UWEC.dev | https://uwec.dev | 12/20/2026 |
+| 1 | Reed Graf | https://www.reedgraf.com | 12/20/2026 |
+| 2 | Jack Hagen | https://hagen.rip | 12/20/2026 |
+| 3 | Silas Eacret | https://silaseacret.com | 12/20/2026 |
+| 4 | Aaron Fraser | https://aaronfraser.dev | 12/20/2026 |
 
 ## How to Get Your Site Added
 
