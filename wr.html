@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#2b2a2d;">
+<a id="dest" style="display:none;"></a>
+<script>
+let urlParams = new URLSearchParams(window.location.search);
+let origin = Number(urlParams.get('origin'));
+let debugText = document.getElementById("debugText");
+
+let webring = ["uwec.dev","reedgraf.com","hagen.rip","silaseacret.com"];
+
+// Send to the next in the ring
+if (urlParams.get('next') != null) {
+    // Last index in array case
+    if (webring.length - 1 == origin) {
+        sendIt(0);
+    }
+    else {
+        sendIt(origin+1);
+    }
+}
+// Send to the prev in the ring
+else if (urlParams.get('back') != null) {
+    if (origin == 0) {
+        sendIt(webring.length - 1);
+    }
+    else {
+        sendIt(origin-1);
+    }
+}
+function sendIt(index) {
+    let link = document.getElementById("dest");
+    link.href = "https://" + webring[index];
+    link.click();
+}
+</script>
+</html>
